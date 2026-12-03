@@ -146,7 +146,7 @@ A web-based application for managing contacts with secure authentication and dat
 <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:tejaspatil13004@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
 </a>
 
